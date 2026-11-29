@@ -28,6 +28,11 @@
 %\setlength{\parskip}{0.5em}
 %\setlength{\parskip}{\baselineskip}
 
+\AddToHook{cmd/appendix/after}{%
+  \crefalias{chapter}{appendix}%
+  \crefalias{Chapter}{Appendix}%
+  }
+
 %=============================== Custom Commands ===============================
 % defined in soul(?)
 %\newcommand{\texthl}[1]{\colorbox{yellow}{#1}}
